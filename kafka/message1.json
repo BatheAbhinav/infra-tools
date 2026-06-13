@@ -1,0 +1,90 @@
+{
+  "meta_data": null,
+  "event_type": "update",
+  "event_info": null,
+  "created_at": "2026-04-07T11:52:34.411Z",
+  "partner_code": "bfhl",
+  "policy_source": null,
+  "partner_id": null,
+  "provider_affiliated_company_code": null,
+  "updated_at": "2026-04-07T11:53:29.650Z",
+  "_id": "4aefb581-e447-4085-aad9-5584935c3c5a",
+  "amount": 2000,
+  "round_off_amount": 2000,
+  "src_order_id": "851591f4-009d-477c-bd18-8a0d4fa63824",
+  "callback_uri": null,
+  "src": "004130b0-2bd8-44c2-895c-09e33549a26b",
+  "pay_method": [
+    "netbanking",
+    "wallet",
+    "card",
+    "upi"
+  ],
+  "payment_uri": "https://api.razorpay.com/v1/payments/SaaprfkJTnGv1c/authenticate",
+  "pg_preference": "razorpay",
+  "pg_details": {
+    "callback_received": true,
+    "offer_data": null,
+    "merchant_key": "RZP_MERCHANT_ID",
+    "merchant_subvention_amount": 0,
+    "success_redirect_url": "https://example.com",
+    "failure_redirect_url": "https://example.com"
+  },
+  "order_type": "s2s",
+  "payment": {
+    "_id": "9a77b740-f866-45c0-82fa-96450f1b1c10",
+    "order_id": "4aefb581-e447-4085-aad9-5584935c3c5a",
+    "pg_payment_id": "pay_SaaprfkJTnGv1c",
+    "method": "netbanking",
+    "status": "captured",
+    "signature": "83594f5c191e614e8bb48df87bbd2fb22dd59cf7329d30b4ce6e41e051e26fd9",
+    "meta_data": {
+      "netbanking": {
+        "provider_name": "HDFC"
+      },
+      "utr": "5632592"
+    },
+    "payment_uri": "https://api.razorpay.com/v1/payments/SaaprfkJTnGv1c/authenticate",
+    "link_expiry_time": "2026-04-07T12:53:10.668Z"
+  },
+  "customer": {
+    "name": "John Smith",
+    "email": "default_customer_email@noemail.com",
+    "contact": "+919860075434"
+  },
+  "currency": "INR",
+  "base_amount": 2000,
+  "transaction_type": "healthpay_payment",
+  "channel": "payrx",
+  "transfer_details": {
+    "status": "queued",
+    "net_payout": 100,
+    "transfer_date": "2026-04-07T00:00:00.000Z"
+  },
+  "payment_summary": {
+    "amount": 2000,
+    "status": "transfer queued",
+    "service_type": "OPD",
+    "provider_name": "default_provider_name",
+    "customer": {
+      "first_name": "John",
+      "last_name": "Smith",
+      "mobile": "+919860075434"
+    },
+    "instruments": {
+      "claims": {
+        "claim_id": "0Zk71000000MemnCAC",
+        "co_pay_amount": 2000,
+        "discount": 500,
+        "status": "authorized",
+        "product_name": "Standard Chartered Outpatient Plan",
+        "coverage_name": "Doctor Consultation",
+        "member_id": "John Test Smith"
+      }
+    },
+    "net_amount": 0,
+    "residual_amount": 0
+  },
+  "pg_order_id": "order_SaapE7AAhZoL7n",
+  "payrx_order_id": "_MXwpPQc"
+}
